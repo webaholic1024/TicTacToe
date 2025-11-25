@@ -1,0 +1,2 @@
+D:\Programming\Languages\mingw64\bin\ar.exe qc libboard.a CMakeFiles/board.dir/src/board.c.obj
+D:\Programming\Languages\mingw64\bin\ranlib.exe libboard.a

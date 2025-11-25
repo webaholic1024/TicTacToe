@@ -1,0 +1,12 @@
+C:/Users/luwic/Desktop/File/Code/cmake/02/out/build/GCC 15.1.0 x86_64-w64-mingw32/CMakeFiles/TicTacToe.dir
+C:/Users/luwic/Desktop/File/Code/cmake/02/out/build/GCC 15.1.0 x86_64-w64-mingw32/CMakeFiles/edit_cache.dir
+C:/Users/luwic/Desktop/File/Code/cmake/02/out/build/GCC 15.1.0 x86_64-w64-mingw32/CMakeFiles/rebuild_cache.dir
+C:/Users/luwic/Desktop/File/Code/cmake/02/out/build/GCC 15.1.0 x86_64-w64-mingw32/board/CMakeFiles/board.dir
+C:/Users/luwic/Desktop/File/Code/cmake/02/out/build/GCC 15.1.0 x86_64-w64-mingw32/board/CMakeFiles/edit_cache.dir
+C:/Users/luwic/Desktop/File/Code/cmake/02/out/build/GCC 15.1.0 x86_64-w64-mingw32/board/CMakeFiles/rebuild_cache.dir
+C:/Users/luwic/Desktop/File/Code/cmake/02/out/build/GCC 15.1.0 x86_64-w64-mingw32/ui/CMakeFiles/ui.dir
+C:/Users/luwic/Desktop/File/Code/cmake/02/out/build/GCC 15.1.0 x86_64-w64-mingw32/ui/CMakeFiles/edit_cache.dir
+C:/Users/luwic/Desktop/File/Code/cmake/02/out/build/GCC 15.1.0 x86_64-w64-mingw32/ui/CMakeFiles/rebuild_cache.dir
+C:/Users/luwic/Desktop/File/Code/cmake/02/out/build/GCC 15.1.0 x86_64-w64-mingw32/robot/CMakeFiles/robot.dir
+C:/Users/luwic/Desktop/File/Code/cmake/02/out/build/GCC 15.1.0 x86_64-w64-mingw32/robot/CMakeFiles/edit_cache.dir
+C:/Users/luwic/Desktop/File/Code/cmake/02/out/build/GCC 15.1.0 x86_64-w64-mingw32/robot/CMakeFiles/rebuild_cache.dir

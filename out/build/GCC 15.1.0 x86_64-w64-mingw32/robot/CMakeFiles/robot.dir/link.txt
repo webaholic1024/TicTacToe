@@ -1,0 +1,2 @@
+D:\Programming\Languages\mingw64\bin\ar.exe qc librobot.a CMakeFiles/robot.dir/src/decision_making_tree.c.obj CMakeFiles/robot.dir/src/minimax.c.obj
+D:\Programming\Languages\mingw64\bin\ranlib.exe librobot.a

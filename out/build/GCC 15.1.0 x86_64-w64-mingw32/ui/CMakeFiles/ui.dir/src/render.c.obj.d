@@ -1,0 +1,27 @@
+ui/CMakeFiles/ui.dir/src/render.c.obj: \
+ C:\Users\luwic\Desktop\File\Code\cmake\02\ui\src\render.c \
+ C:/Users/luwic/Desktop/File/Code/cmake/02/ui/inc/render.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/stdio.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/corecrt_stdio_config.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/corecrt.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/_mingw.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/_mingw_mac.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/_mingw_secapi.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/vadefs.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/sdks/_mingw_ddk.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/_mingw_off_t.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/swprintf.inl \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/sec_api/stdio_s.h \
+ C:/Users/luwic/Desktop/File/Code/cmake/02/board/inc/board.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/string.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/crtdefs.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/sec_api/string_s.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/malloc.h \
+ D:/Programming/Languages/mingw64/lib/gcc/x86_64-w64-mingw32/15.1.0/include/mm_malloc.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/stdlib.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/corecrt_wstdlib.h \
+ D:/Programming/Languages/mingw64/lib/gcc/x86_64-w64-mingw32/15.1.0/include/limits.h \
+ D:/Programming/Languages/mingw64/lib/gcc/x86_64-w64-mingw32/15.1.0/include/syslimits.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/limits.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/sec_api/stdlib_s.h \
+ D:/Programming/Languages/mingw64/x86_64-w64-mingw32/include/errno.h

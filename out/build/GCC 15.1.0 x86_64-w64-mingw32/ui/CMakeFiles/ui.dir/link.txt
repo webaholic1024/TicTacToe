@@ -1,0 +1,2 @@
+D:\Programming\Languages\mingw64\bin\ar.exe qc libui.a CMakeFiles/ui.dir/src/render.c.obj
+D:\Programming\Languages\mingw64\bin\ranlib.exe libui.a

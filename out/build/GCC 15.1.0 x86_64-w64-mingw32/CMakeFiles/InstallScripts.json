@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/luwic/Desktop/File/Code/cmake/02/out/build/GCC 15.1.0 x86_64-w64-mingw32/cmake_install.cmake",
+		"C:/Users/luwic/Desktop/File/Code/cmake/02/out/build/GCC 15.1.0 x86_64-w64-mingw32/board/cmake_install.cmake",
+		"C:/Users/luwic/Desktop/File/Code/cmake/02/out/build/GCC 15.1.0 x86_64-w64-mingw32/ui/cmake_install.cmake",
+		"C:/Users/luwic/Desktop/File/Code/cmake/02/out/build/GCC 15.1.0 x86_64-w64-mingw32/robot/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

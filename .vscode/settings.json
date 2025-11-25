@@ -1,0 +1,20 @@
+{
+    "files.associations": {
+        "stdio.h": "c",
+        "decision_making_tree.h": "c",
+        "board.h": "c",
+        "functional": "c",
+        "string.h": "c",
+        "charconv": "c",
+        "optional": "c",
+        "ranges": "c",
+        "system_error": "c",
+        "array": "c",
+        "tuple": "c",
+        "type_traits": "c",
+        "utility": "c",
+        "calc.h": "c",
+        "render.h": "c",
+        "minimax.h": "c"
+    }
+}
